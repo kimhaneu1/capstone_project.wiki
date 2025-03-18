@@ -6,7 +6,7 @@
   - 난이도 조정을 위해 미리보기 개수는 한정되어있다.
 - 이외에는 일반적인 오목 규칙과 동일하다.
 
-https://github.com/user-attachments/assets/8e57b8a6-3ea2-43dc-96d6-72ff86e1ed8a
+https://github.com/kimhaneu1/capstone_project/raw/refs/heads/main/PlayRule.mp4
 
 * * *
 
