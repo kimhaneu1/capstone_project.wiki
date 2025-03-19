@@ -8,7 +8,7 @@
 
 ### 배경
 
-<img width="662" alt="image" src="https://github.com/user-attachments/assets/06855903-9246-41ef-8f36-0c119ab53b73" />
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/06855903-9246-41ef-8f36-0c119ab53b73" />
 
 
 ### 주제
