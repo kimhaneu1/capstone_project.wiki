@@ -1,4 +1,4 @@
-## Home
+## [Home](/kimhaneu1/capstone_project/wiki/Home)
 
 ### Schedule 📆
 
