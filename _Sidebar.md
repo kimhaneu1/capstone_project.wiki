@@ -1,3 +1,5 @@
+## Home
+
 ### Schedule 📆
 
 - [3월1주차](/kimhaneu1/capstone_project/wiki/3월1주차)
