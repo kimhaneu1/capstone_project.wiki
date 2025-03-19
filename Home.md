@@ -2,6 +2,8 @@
 
 - Game Title: 뭔가 이상한 오목
 
+### 게임의 탄생
+
 > [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)
 
 ## Project Document
@@ -29,6 +31,11 @@
 
 <details>
 <summary>3월</summary>
+
+
+#### 3월 2주차
+
+
 
 #### 3월 3주차
 
