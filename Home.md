@@ -20,6 +20,9 @@
 
 ### 목표
 
+<details>
+<summary>3월</summary>
+
 #### 3월 3주차
 
 - UI요소 제작
@@ -28,6 +31,11 @@
 #### 3월 4주차
 
 - 기능 구현
+
+</details>
+
+<details>
+<summary>4월</summary>
 
 #### 4월 1주차
 
@@ -47,6 +55,10 @@
 
 #### 4월 5주차
 
+</details>
+
+<details>
+<summary>5월</summary>
 
 #### 5월 1주차
 
@@ -60,6 +72,11 @@
 #### 5월 4주차
 
 
+</details>
+
+<details>
+<summary>5월</summary>
+
 #### 6월 1주차
 
 
@@ -67,3 +84,5 @@
 
 
 #### 6월 3주차
+
+</details>
