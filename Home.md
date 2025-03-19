@@ -10,6 +10,11 @@
 
 두명이서 시작한 아이디어 회의로 저희 게임은 탄생했습니다. ☺️
 
+
+## Project Overview
+
+<img width="800" alt="image" src="https://github.com/user-attachments/assets/06855903-9246-41ef-8f36-0c119ab53b73" />
+
 ## Project Document
 
 [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)
@@ -23,10 +28,6 @@
 - Dedicated Server: Photon
 - Database: 뒤끝
 
-
-## Project Overview
-
-<img width="800" alt="image" src="https://github.com/user-attachments/assets/06855903-9246-41ef-8f36-0c119ab53b73" />
 
 ## Project Term
 
