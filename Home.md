@@ -6,6 +6,11 @@
 ### 프로젝트 기간
 2025.03 ~ 2025.06
 
+### 배경
+
+<img width="662" alt="image" src="https://github.com/user-attachments/assets/06855903-9246-41ef-8f36-0c119ab53b73" />
+
+
 ### 주제
 
 - 뭔가 이상한 오목
