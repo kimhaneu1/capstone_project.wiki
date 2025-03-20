@@ -45,12 +45,13 @@
 
 #### [3월3주차](/kimhaneu1/capstone_project/wiki/3월3주차)
 
-- 하늘: UIPopUp 제작
+- 하늘: Script 구조 제작
+
 - 선영: UI 요소 제작
 
 #### 3월4주차
 
-- 하늘: UI Script 구조 제작
+- 하늘: UIPopUp 제작
 - 선영: UI 요소 제작
 
 </details>
