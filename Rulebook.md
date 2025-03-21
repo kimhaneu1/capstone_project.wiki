@@ -19,9 +19,8 @@
 > 흑돌이 먼저 15턴에서 오목알이 사라진다. <details>
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/7a76f0f1-ccda-4a7b-859d-f25367d0a991" />
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/4c8ec847-3967-4ed7-bbef-ad403de277d7" />
-> <img width="300" alt="image" src="https://github.com/user-attachments/assets/243b1329-4c10-4654-8c6d-bccff4d88b70" />
-> 설명을 덧붙이면, 각자 자신의 차례일때 7돌인 상태에서 마지막 돌을 착수하면 8개가 된다.
-> </details>
+> <img width="300" alt="image" src="https://github.com/user-attachments/assets/243b1329-4c10-4654-8c6d-bccff4d88b70" /><br>
+> 각자 자신의 차례일때 7돌인 상태에서 마지막 돌을 착수하면 8개가 된다.</details>
 
 ### Rule 3
 > 게임 형평성을 위해 백돌은 미리보기 찬스를 가질 수 있다. <details>
