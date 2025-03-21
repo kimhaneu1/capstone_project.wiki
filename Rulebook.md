@@ -1,5 +1,7 @@
 # 뭔가 이상한 오목 규칙
 
+##### [🎮click & Download RuleBook🎮](https://github.com/kimhaneu1/capstone_project/raw/refs/heads/main/PlayRule.mp4)
+
 ### Rule 1
 > 매칭 버튼을 누르고, 매칭시 1:1 오목 대결이 시작된다. <details> 
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/bffc64a4-c96f-4c67-9ef7-cdb06404f3cb" />
@@ -33,8 +35,6 @@
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/0e90ea8e-d22e-48d4-9ae4-99087ee64b08" />
 > <img width="300" alt="image" src="https://github.com/user-attachments/assets/4571507b-5d75-4cb8-abb5-f9c2e2759e1d" />
 > </details>
-
-[Download RuleBook](https://github.com/kimhaneu1/capstone_project/raw/refs/heads/main/PlayRule.mp4)
 
 * * *
 
