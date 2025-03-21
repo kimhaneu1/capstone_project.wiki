@@ -1,6 +1,6 @@
 # 뭔가 이상한 오목 규칙
 
-##### [🎮Click & Download RuleBook🎮](https://github.com/kimhaneu1/capstone_project/raw/refs/heads/main/PlayRule.mp4)
+#### [🎮Click & Download RuleBook🎮](https://github.com/kimhaneu1/capstone_project/raw/refs/heads/main/PlayRule.mp4)
 
 ### Rule 1
 > 매칭 버튼을 누르고, 매칭시 1:1 오목 대결이 시작된다. <details> 
