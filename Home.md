@@ -41,7 +41,7 @@
 
 #### [3월1주차](/kimhaneu1/capstone_project/wiki/3월1주차)
 
-#### [3월2주차](https://github.com/kimhaneu1/capstone_project/wiki/3%EC%9B%942%EC%A3%BC%EC%B0%A8)
+#### [3월2주차](/kimhaneu1/capstone_project/wiki/3월2주차)
 
 #### [3월3주차](/kimhaneu1/capstone_project/wiki/3월3주차)
 
@@ -49,10 +49,10 @@
 
 - 선영: UI 요소 제작
 
-#### 3월4주차
+#### [3월4주차](/kimhaneu1/capstone_project/wiki/3월4주차)
 
-- 하늘: UIPopUp 제작
-- 선영: UI 요소 제작
+- 하늘: Photon 연동, 게임씬 제작
+- 선영: DOTween 제작
 
 </details>
 
