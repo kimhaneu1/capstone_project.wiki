@@ -1,6 +1,6 @@
 # Odd Omok
 
-- Game Title: 뭔가 이상한 오목
+### Game Title: 뭔가 이상한 오목
 
 > Rulebook Preview 이미지
 
