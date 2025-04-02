@@ -2,7 +2,10 @@
 
 - Game Title: 뭔가 이상한 오목
 
-구현 목표: [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)
+<img src="https://github.com/user-attachments/assets/8ab0c64a-4121-413b-80cf-192461bfe662" width="300px">
+
+> Preview
+> [Rulebook 보러가기](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)
 
 ### 게임의 탄생
 
