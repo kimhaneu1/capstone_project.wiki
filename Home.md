@@ -4,6 +4,7 @@
 
 > Rulebook Preview 이미지
 
+<img src="https://github.com/user-attachments/assets/44f65338-9256-4869-b59b-49b78ba0f82b" width="300px">
 <img src="https://github.com/user-attachments/assets/8ab0c64a-4121-413b-80cf-192461bfe662" width="300px">
 
 > <h4><a href="https://github.com/kimhaneu1/capstone_project/wiki/Rulebook">상세한 규칙 보러가기</a></h4>
