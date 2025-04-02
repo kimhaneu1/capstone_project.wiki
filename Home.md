@@ -2,6 +2,8 @@
 
 - Game Title: 뭔가 이상한 오목
 
+구현 목표: [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)
+
 ### 게임의 탄생
 
 "재미있는 게임을 개발하자!" 라는 마음가짐으로 아이디어 노트에 여러 게임을 적었습니다.
