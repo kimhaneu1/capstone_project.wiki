@@ -9,6 +9,8 @@
 
 > <h4><a href="https://github.com/kimhaneu1/capstone_project/wiki/Rulebook">상세한 규칙 보러가기</a></h4>
 
+* * *
+
 ### 게임의 탄생
 
 "재미있는 게임을 개발하자!" 라는 마음가짐으로 아이디어 노트에 여러 게임을 적었습니다.
