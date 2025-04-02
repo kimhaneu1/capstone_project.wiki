@@ -4,8 +4,8 @@
 
 <img src="https://github.com/user-attachments/assets/8ab0c64a-4121-413b-80cf-192461bfe662" width="300px">
 
-> Preview
-> [Rulebook 보러가기](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)
+> Rulebook Preview<br>
+> <h3>[Rulebook 보러가기](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook)</h3>
 
 ### 게임의 탄생
 
