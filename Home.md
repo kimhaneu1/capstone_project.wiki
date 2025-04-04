@@ -68,7 +68,7 @@
 <details>
 <summary>4월</summary>
 
-#### 4월1주차
+#### [4월1주차](/kimhaneu1/capstone_project/wiki/4월1주차)
 
 - 하늘: 게임 로직(클라, 서버) 제작
 - 선영: 오류 해결
