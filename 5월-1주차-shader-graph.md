@@ -56,4 +56,6 @@
 
 - 변경후
 
-<img width="1043" alt="image" src="https://github.com/user-attachments/assets/c0003f37-cdbc-4689-94a3-a7977b2046d7" />
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/c0003f37-cdbc-4689-94a3-a7977b2046d7" />
+
+> 게임이 좀 더 입체적이고 몰입감있어짐
