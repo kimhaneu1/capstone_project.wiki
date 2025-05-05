@@ -1,4 +1,19 @@
+# 결과물
 
+- 변경전
+
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/636a73b8-3583-4d9d-963d-2eec0cf86883" />
+
+- 변경후
+
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/c0003f37-cdbc-4689-94a3-a7977b2046d7" />
+
+> 게임이 좀 더 입체적이고 몰입감있어짐
+
+
+* * *
+
+# 진행과정
 
 <img width="800" alt="image" src="https://github.com/user-attachments/assets/c9e33f9d-76bb-441e-a18b-4d14bedc783b" />
 
@@ -49,13 +64,3 @@
 <img width="1004" alt="image" src="https://github.com/user-attachments/assets/0d2179dc-6661-48ad-ac89-8b24747eb4cf" />
 
 * * *
-
-- 변경전
-
-<img width="716" alt="image" src="https://github.com/user-attachments/assets/636a73b8-3583-4d9d-963d-2eec0cf86883" />
-
-- 변경후
-
-<img width="716" alt="image" src="https://github.com/user-attachments/assets/c0003f37-cdbc-4689-94a3-a7977b2046d7" />
-
-> 게임이 좀 더 입체적이고 몰입감있어짐
