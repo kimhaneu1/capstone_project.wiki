@@ -47,3 +47,13 @@
 - 최종
 
 <img width="1004" alt="image" src="https://github.com/user-attachments/assets/0d2179dc-6661-48ad-ac89-8b24747eb4cf" />
+
+* * *
+
+- 변경전
+
+<img width="716" alt="image" src="https://github.com/user-attachments/assets/636a73b8-3583-4d9d-963d-2eec0cf86883" />
+
+- 변경후
+
+<img width="1043" alt="image" src="https://github.com/user-attachments/assets/c0003f37-cdbc-4689-94a3-a7977b2046d7" />
