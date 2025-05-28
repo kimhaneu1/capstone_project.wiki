@@ -121,9 +121,9 @@
 </details>
 
 <details>
-<summary>6월(미정)</summary>
+<summary>6월</summary>
 
-#### 6월1주차
+#### [6월 1주차](/kimhaneu1/capstone_project/wiki/6월1주차)
 
 
 #### 6월2주차
