@@ -13,6 +13,6 @@
 - [4월5주차](/kimhaneu1/capstone_project/wiki/4월5주차)
 - [5월1주차](/kimhaneu1/capstone_project/wiki/5월1주차)
 - [5월2주차](/kimhaneu1/capstone_project/wiki/5월2주차)
-- [5월3주차](/kimhaneu1/capstone_project/wiki/5월3주차)
+- [5월3주차](/kimhaneu1/capstone_project/wiki/5월4주차)
 
 ##### [Rulebook](https://github.com/kimhaneu1/capstone_project/wiki/Rulebook) 🎮
